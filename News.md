@@ -1,4 +1,4 @@
-# 18/20/2022: Ubuntu-20.04
+# 18/10/2022: Ubuntu-20.04
 
 Hitherto, the project has been based on Ubuntu-18.04 LTS.  While it is still supported, my image AV shows vulnerabilities in supporting software; and so now feels like a good time to migrate.
 
